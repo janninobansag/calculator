@@ -1,0 +1,46 @@
+.display {
+  display: flex;
+  border-radius: 5px;
+  border: 2px solid #4CAF50;
+  width: 40%;
+  height: 100%;
+  
+  align-items: center;
+  justify-content: center;
+  
+
+}
+
+.display input {
+    width: 90%;
+    height: 40px;
+
+    border: none;
+    outline: none;
+
+    font-size: 20px;
+    background-color: white;
+    color: black;
+}
+
+.buttons {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 5rem;
+  margin: 4px 2px;
+ 
+ border-radius: 2rem;
+ width: 30%;
+}
+
+.buttons button {
+font-size: 2rem;
+border-radius: 2rem;
+padding: 10px 20px;
+cursor: pointer;
+}
